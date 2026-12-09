@@ -4,6 +4,12 @@ Research Relay is a desktop and web dashboard for research projects, AI conversa
 
 [Open the web workspace](https://research-relay-workspace.crafty-boot-5238.chatgpt.site) · [Download the macOS app](https://github.com/michellejdong/research-relay/raw/refs/heads/main/Research-Relay-macOS.zip) · [Download the source](https://github.com/michellejdong/research-relay/raw/refs/heads/main/Research-Relay-source.zip)
 
+## Screenshots
+
+### Overview
+
+![The Research Relay example workspace with project cards, AI conversation counts, and upcoming deadlines](docs/screenshots/overview.jpg)
+
 ## Get started
 
 1. Open the web workspace and explore the example dashboard. Sign in with ChatGPT to open your own workspace. **Getting started** in the sidebar walks through the main features.
