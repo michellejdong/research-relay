@@ -6,9 +6,23 @@ Research Relay is a desktop and web dashboard for research projects, AI conversa
 
 ## Screenshots
 
+These views show the public example workspace.
+
 ### Overview
 
 ![The Research Relay example workspace with project cards, AI conversation counts, and upcoming deadlines](docs/screenshots/overview.jpg)
+
+### Project conversations
+
+![Conversations tab showing a completed ChatGPT conversation and controls to link a chat or run a prompt](docs/screenshots/project-conversations.jpg)
+
+### Plan & progress
+
+![Project plan with task completion, deadlines, next steps, and logged work sessions](docs/screenshots/project-plan.jpg)
+
+### Read later
+
+![Reading list with topic, urgency, and review-status filters and a saved physics paper](docs/screenshots/read-later.jpg)
 
 ## Get started
 
